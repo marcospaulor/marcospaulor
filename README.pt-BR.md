@@ -35,9 +35,9 @@ Nas horas vagas: um **SaaS de finanças pessoais** em TypeScript.
 
 Criei o **Paralaxe** para explorar uma pergunta: qual é a distância entre duas estrelas que parecem vizinhas em uma foto? O aplicativo identifica as estrelas do céu noturno e permite girar a cena em 3D. Tudo roda no navegador e a foto fica no seu dispositivo.
 
-| Antes · Foto original | Depois · Visualização 3D |
-| :---: | :---: |
-| ![Via Láctea sobre o deserto do Atacama](images/paralaxe-original.jpg) | ![Visualização em 3D das estrelas e constelações identificadas em uma foto do céu noturno](images/paralaxe.webp) |
+[![Foto do céu no celular e mapa 3D gerado pelo Paralaxe no navegador](images/paralaxe-pt.webp)](https://marcospaulor.github.io/paralaxe/)
+
+[Foto original](images/paralaxe-original.jpg) · [Visualização 3D](images/paralaxe.webp)
 
 [**Abrir o Paralaxe**](https://marcospaulor.github.io/paralaxe/) · React · TypeScript · Three.js
 
