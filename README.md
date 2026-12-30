@@ -35,7 +35,9 @@ On the side: a **personal finance SaaS** in TypeScript.
 
 I built **Paralaxe** to explore a question: how far apart are two stars that look close together in a photo? The app identifies stars in a night sky photo and lets you rotate the scene in 3D. It runs in your browser, so the photo stays on your device.
 
-[![3D view of the stars and constellations identified in a night sky photo](images/paralaxe.webp)](https://marcospaulor.github.io/paralaxe/)
+| Before · Original photo | After · 3D view |
+| :---: | :---: |
+| ![Milky Way over the Atacama Desert](images/paralaxe-original.jpg) | ![3D view of the stars and constellations identified in a night sky photo](images/paralaxe.webp) |
 
 [**Open Paralaxe**](https://marcospaulor.github.io/paralaxe/) · React · TypeScript · Three.js
 
