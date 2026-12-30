@@ -31,18 +31,6 @@ Gosto de sistemas que continuam simples enquanto crescem, e de entregar em vez d
 
 Nas horas vagas: um **SaaS de finanças pessoais** em TypeScript.
 
-## Paralaxe
-
-Criei o **Paralaxe** para explorar uma pergunta: qual é a distância entre duas estrelas que parecem vizinhas em uma foto? O aplicativo identifica as estrelas do céu noturno e permite girar a cena em 3D. Tudo roda no navegador e a foto fica no seu dispositivo.
-
-[![Foto do céu no celular e mapa 3D gerado pelo Paralaxe no navegador](images/paralaxe-pt.webp)](https://marcospaulor.github.io/paralaxe/)
-
-[Foto original](images/paralaxe-original.jpg) · [Visualização 3D](images/paralaxe.webp)
-
-[**Abrir o Paralaxe**](https://marcospaulor.github.io/paralaxe/) · React · TypeScript · Three.js
-
-Foto de origem: [ESO/Y. Beletsky](https://www.eso.org/public/images/uhd_beletsky_alma_04/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
-
 ## Stack
 
 | Área | Tecnologias |
@@ -53,10 +41,11 @@ Foto de origem: [ESO/Y. Beletsky](https://www.eso.org/public/images/uhd_beletsky
 | **Dados & Infra** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,supabase,aws,docker" height="40" alt="MongoDB, PostgreSQL, Firebase, Supabase, AWS, Docker"> <img src="https://go-skill-icons.vercel.app/api/icons?i=mongoose,drizzle" height="40" alt="Mongoose, Drizzle"> |
 | **Testes & ferramentas** | <img src="https://skillicons.dev/icons?i=jest,sentry,git,postman,linux" height="40" alt="Jest, Sentry, Git, Postman, Linux"> <img src="https://go-skill-icons.vercel.app/api/icons?i=turborepo,biome" height="40" alt="Turborepo, Biome"> |
 
-## Projetos open source
+## Projetos em destaque
 
 | Projeto | Stack | O que é |
 | :-- | :-- | :-- |
+| 🌌 [**Paralaxe**](https://marcospaulor.github.io/paralaxe/) | React · TypeScript · Three.js | Identifica estrelas em uma foto do céu noturno e gera um mapa 3D no navegador. |
 | ⭐ [**UFCAT Serviços**](https://github.com/marcospaulor/ufcat_app) | Flutter · Firebase | App multiplataforma que centraliza notícias, eventos, editais e cardápios da UFCAT para toda a comunidade. |
 | 🍽️ [**Gerenciador de Cardápio do RU**](https://github.com/marcospaulor/ru-ufcat-menu) | Next.js · Tailwind · Firebase | Dashboard usado pela nutricionista do RU para publicar o cardápio direto no app. |
 | 🕸️ [**Web Scraper UFCAT**](https://github.com/marcospaulor/webscrap-site-ufcat) | Python | Coleta notícias, eventos e editais do site da UFCAT para alimentar o app. |

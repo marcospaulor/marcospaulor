@@ -31,18 +31,6 @@ I like systems that stay simple as they grow, and shipping over polishing foreve
 
 On the side: a **personal finance SaaS** in TypeScript.
 
-## Paralaxe
-
-I built **Paralaxe** to explore a question: how far apart are two stars that look close together in a photo? The app identifies stars in a night sky photo and lets you rotate the scene in 3D. It runs in your browser, so the photo stays on your device.
-
-[![Night sky photo on a phone and the resulting 3D star map in a browser](images/paralaxe-en.webp)](https://marcospaulor.github.io/paralaxe/)
-
-[Original photo](images/paralaxe-original.jpg) · [3D view](images/paralaxe.webp)
-
-[**Open Paralaxe**](https://marcospaulor.github.io/paralaxe/) · React · TypeScript · Three.js
-
-Source photo: [ESO/Y. Beletsky](https://www.eso.org/public/images/uhd_beletsky_alma_04/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
-
 ## Stack
 
 | Area | Technologies |
@@ -53,10 +41,11 @@ Source photo: [ESO/Y. Beletsky](https://www.eso.org/public/images/uhd_beletsky_a
 | **Data & Infra** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,supabase,aws,docker" height="40" alt="MongoDB, PostgreSQL, Firebase, Supabase, AWS, Docker"> <img src="https://go-skill-icons.vercel.app/api/icons?i=mongoose,drizzle" height="40" alt="Mongoose, Drizzle"> |
 | **Testing & tooling** | <img src="https://skillicons.dev/icons?i=jest,sentry,git,postman,linux" height="40" alt="Jest, Sentry, Git, Postman, Linux"> <img src="https://go-skill-icons.vercel.app/api/icons?i=turborepo,biome" height="40" alt="Turborepo, Biome"> |
 
-## Open source projects
+## Featured projects
 
 | Project                                                                         | Stack                         | What it is                                                                                                      |
 | :------------------------------------------------------------------------------ | :---------------------------- | :-------------------------------------------------------------------------------------------------------------- |
+| 🌌 [**Paralaxe**](https://marcospaulor.github.io/paralaxe/) | React · TypeScript · Three.js | Identifies stars in a night sky photo and maps them in 3D in the browser. |
 | ⭐ [**UFCAT Serviços**](https://github.com/marcospaulor/ufcat_app)              | Flutter · Firebase            | Cross-platform app centralizing UFCAT news, events, public notices and cafeteria menus for the whole community. |
 | 🍽️ [**RU Menu Manager**](https://github.com/marcospaulor/ru-ufcat-menu)         | Next.js · Tailwind · Firebase | Dashboard the RU nutritionist uses to publish the cafeteria menu straight into the mobile app.                  |
 | 🕸️ [**UFCAT Web Scraper**](https://github.com/marcospaulor/webscrap-site-ufcat) | Python                        | Collects news, events and public notices from the UFCAT website to feed the app.                                |
