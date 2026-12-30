@@ -31,6 +31,16 @@ Gosto de sistemas que continuam simples enquanto crescem, e de entregar em vez d
 
 Nas horas vagas: um **SaaS de finanças pessoais** em TypeScript.
 
+## Paralaxe
+
+Criei o **Paralaxe** para explorar uma pergunta: qual é a distância entre duas estrelas que parecem vizinhas em uma foto? O aplicativo identifica as estrelas do céu noturno e permite girar a cena em 3D. Tudo roda no navegador e a foto fica no seu dispositivo.
+
+[![Visualização em 3D das estrelas e constelações identificadas em uma foto do céu noturno](images/paralaxe.webp)](https://marcospaulor.github.io/paralaxe/)
+
+[**Abrir o Paralaxe**](https://marcospaulor.github.io/paralaxe/) · React · TypeScript · Three.js
+
+Foto de origem: [ESO/Y. Beletsky](https://www.eso.org/public/images/uhd_beletsky_alma_04/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+
 ## Stack
 
 | Área | Tecnologias |

@@ -31,6 +31,16 @@ I like systems that stay simple as they grow, and shipping over polishing foreve
 
 On the side: a **personal finance SaaS** in TypeScript.
 
+## Paralaxe
+
+I built **Paralaxe** to explore a question: how far apart are two stars that look close together in a photo? The app identifies stars in a night sky photo and lets you rotate the scene in 3D. It runs in your browser, so the photo stays on your device.
+
+[![3D view of the stars and constellations identified in a night sky photo](images/paralaxe.webp)](https://marcospaulor.github.io/paralaxe/)
+
+[**Open Paralaxe**](https://marcospaulor.github.io/paralaxe/) · React · TypeScript · Three.js
+
+Source photo: [ESO/Y. Beletsky](https://www.eso.org/public/images/uhd_beletsky_alma_04/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+
 ## Stack
 
 | Area | Technologies |
